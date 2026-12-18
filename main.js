@@ -1,4 +1,4 @@
-const socket = io("https://socket-io-app.vercel.app");
+const socket = io("https://socket-io-app-beta.vercel.app/");
 
 const form = document.getElementById("form");
 const input = document.getElementById("input");
